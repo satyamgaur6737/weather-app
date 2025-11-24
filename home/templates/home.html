@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+
+    <form method="get" class="main">
+        <input type="text" name="city" placeholder="Enter city name" >
+        <button class="search" type="submit">Search Weather</button>
+    </form>
+
+    <br>
+
+    <!-- {% if error %}
+        <h3 style="color:red">{{ error }}</h3>
+    {% endif %} -->
+
+    {% if city %}
+        <div class="center">
+
+            <h2>{{ city }}</h2>
+            
+            <img src="https://openweathermap.org/img/wn/{{ icon }}@2x.png">
+
+            <h3>{{ description }}</h3>
+            <p>🌡 Temp: {{ temp }} °C</p>
+            <p>💧 Humidity: {{ humidity }}%</p>
+            <p>💨 Wind: {{ wind }} m/s</p>
+        </div>
+
+    {% endif %}
+
+    <!-- {% if not city %}
+        <div class="center">
+            <h2>{{ error }}</h2>
+            <img src="https://openweathermap.org/img/wn/{{ icon }}@2x.png">
+
+            <h3>{{ description }}</h3>
+            {% if temp is not None %}
+            <p>🌡 Temp: {{ temp }} °C</p>
+            {% endif %}
+            <p>💧 Humidity: {{ humidity }}%</p>
+            <p>💨 Wind: {{ wind }} m/s</p>
+        </div>  
+    {% endif %}  -->
+   {% if error %}
+        <div class="center">
+            <h2>{{ error }}</h2>
+            <img src="https://openweathermap.org/img/wn/{{ icon }}@2x.png">
+
+            <h3>{{ description }}</h3>
+            {% if temp is not None %}
+            <p>🌡 Temp: {{ temp }} °C</p>
+            {% endif %}
+            <p>💧 Humidity: {{ humidity }}%</p>
+            <p>💨 Wind: {{ wind }} m/s</p>
+        </div>  
+    {% endif %} 
+ 
+
+</div>
+
+{% endblock %}
+

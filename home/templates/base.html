@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            background: rgb(83, 85, 85);
+        }
+
+        .container{
+            width: 400px;
+            margin: 50px auto;
+            background: rgb(72, 137, 164);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #aaa;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        .main{
+            text-align: center;
+        }
+        .search{
+            margin-top: 10px;
+            width: 50%;
+            padding: 10px;
+            background: rgb(5, 22, 73);
+            border-radius: 8px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+           /* display: flex;
+           justify-content: center; */
+           
+        }
+
+        .search:hover{
+            background: rgb(4, 90, 37);
+        }
+
+        .center{
+            text-align: center;
+        }
+
+        img{
+            width: 90px;
+        }
+    </style>
+</head>
+<body>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+</html>
