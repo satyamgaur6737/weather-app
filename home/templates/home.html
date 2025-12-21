@@ -29,19 +29,7 @@
 
     {% endif %}
 
-    <!-- {% if not city %}
-        <div class="center">
-            <h2>{{ error }}</h2>
-            <img src="https://openweathermap.org/img/wn/{{ icon }}@2x.png">
-
-            <h3>{{ description }}</h3>
-            {% if temp is not None %}
-            <p>🌡 Temp: {{ temp }} °C</p>
-            {% endif %}
-            <p>💧 Humidity: {{ humidity }}%</p>
-            <p>💨 Wind: {{ wind }} m/s</p>
-        </div>  
-    {% endif %}  -->
+   
    {% if error %}
         <div class="center">
             <h2>{{ error }}</h2>
